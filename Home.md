@@ -1,3 +1,3 @@
 # Hide & Seek
 
-## # Description
+## Description
