@@ -2,5 +2,5 @@
 <hr> 
 | Name | E-mail     | Github Username  | 
 |----------|-------------|---------------|
-| Netanel Gabay  | GabayNati@Gmail.Com |[NetanelGabay](https://github.com/gabaynati)   |
-| Gili Mizrahi  | Gili1054@Gmail.Com |[GiliMizrahi](https://github.com/gili123)   |
+| Netanel Gabay  | GabayNati@Gmail.Com |[Netanel Gabay](https://github.com/gabaynati)   |
+| Gili Mizrahi  | Gili1054@Gmail.Com |[Gili Mizrahi](https://github.com/gili123)   |
