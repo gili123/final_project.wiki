@@ -18,7 +18,6 @@ After the game is started the players divided to teams, each team needs to kill 
 <br>
 <br>
 
-***
 **Game states diagram:**
 
 ![Game state diagram](https://github.com/gili123/final_project/blob/master/Project%20diagrams/GameStateDiagram.png)
@@ -27,7 +26,6 @@ After the game is started the players divided to teams, each team needs to kill 
 <br>
 <br>
 
-***
 
 **Player states diagram:**
 
