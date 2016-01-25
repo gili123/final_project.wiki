@@ -29,7 +29,7 @@ After the game is started the players divided to teams, each team needs to kill 
 
 ***
 
-**Player state diagram:**
+**Player states diagram:**
 
 ![Player state diagram](https://github.com/gili123/final_project/blob/master/Project%20diagrams/PlayerStateDiagram.png)
 ![Player state cases](https://github.com/gili123/final_project/blob/master/Project%20diagrams/PlayerTestCases.png)
