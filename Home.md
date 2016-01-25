@@ -1,7 +1,7 @@
 # Hide & Seek - Software Engineering Final Project
 
 ## Description
-Hide & Seek is a reality first person shooting game for android devices used Augmented reality.
+Hide & Seek is a reality first person shooting game for android devices used augmented reality.
 The game user interface is the real life via the phone camera in addition to virtual graphics(like guns) to provide the user a more realistic experience.
 The game intended for two or more players.
 Each user can create a new game at the server or join to exist game.
