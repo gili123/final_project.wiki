@@ -28,6 +28,7 @@ After the game is started the players divided to two teams, each team needs to k
 <br>
 To illustrate the game states situations from the moment of creating a new game until the game is over (one team winning), see the next states diagrams.
 <br>
+<br>
 **Game states diagram:**
 
 ![Game state diagram](https://github.com/gili123/final_project/blob/master/Project%20diagrams/GameStateDiagram.png)
