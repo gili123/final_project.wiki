@@ -6,6 +6,8 @@ version: Luna 4.4/Mars 4.5
 Programming Languages: Java/XML/SQL
 <br>
 addition tools: SDK emulator, android hardware devices.
+<br>
+External library: [openCV](http://opencv.org/)
 
 <br>
 
