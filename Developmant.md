@@ -1,16 +1,16 @@
 ### Client side:
-Eclipse with ADT(Android Developer Tools) plugin framework.
+Framework: Eclipse with ADT(Android Developer Tools) plugin.
 <br>
 version: Luna 4.4/Mars 4.5
 <br>
 Programming Languages: Java/XML/SQL
 <br>
-addition tools: SDK emulator
+addition tools: SDK emulator, android hardware devices.
 
 <br>
 
 ### Server side:
-Eclipse framework
+Framework: Eclipse
 <br>
 version: Luna 4.4/Mars 4.5
 <br>
