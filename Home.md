@@ -10,7 +10,6 @@ The game intended for two or more players.
 <br>
 <br>
 
-***
 ## User Manual
 <br>
 After the user install the game on his android device and run it, the user asks to create new account (only at the first time).
@@ -37,6 +36,7 @@ To illustrate the game states situations from the moment of creating a new game 
 ![Game state cases](https://github.com/gili123/final_project/blob/master/Project%20diagrams/GameTestCases.png)
 
 <br>
+***
 <br>
 
 
