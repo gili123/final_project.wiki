@@ -11,6 +11,8 @@ The game intended for two or more players.
 <br>
 
 ***
+## User Manual
+<br>
 After the user install the game on his android device and run it, the user asks to create new account (only at the first time).
 <br>
 while the user already registered to the system, he can create a new game at the server that another users can be join to, or alternatively join to exist game.
